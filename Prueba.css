@@ -1,0 +1,73 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #03324d, #b5aeca);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor{
+    background: rgb(231, 188, 209);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0cap 2cap 25px rgba(159, 27, 211, 0.568);
+     background: linear-gradient(135deg,
+      #0c6294, #8969e9);
+}
+
+h1{
+     background: linear-gradient(135deg, 
+     #50f3eb, #4a21c5);
+}
+
+p{
+    color: hsla(0, 0%, 100%, 0.635);
+       font-size: 25px;
+}
+
+button{
+    background: #4facfe;
+    border: none;
+    padding: 15px 25px;
+    color: rgb(247, 3, 3);
+    font-size: 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+     background: linear-gradient(135deg,
+      #9aa6ad, #4000ff);
+}
+
+button:hover{
+    background: #0077ff;
+     background: linear-gradient(135deg,
+      #9e7799, #b133ca);
+}
+
+.flor{
+    width:120px;
+    position:fixed;
+}
+
+.arriba-izq{
+    top:0;
+    left:0;
+}
+
+.arriba-der{
+    top:0;
+    right:0;
+}
+
+.abajo-izq{
+    bottom:0;
+    left:0;
+}
+
+.abajo-der{
+    bottom:0;
+    right:0;
+}
